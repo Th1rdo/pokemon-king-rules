@@ -12,7 +12,7 @@ aliases: [House Rules, Regras da Casa]
 - O que o Heroes não cobre e não está aqui fica em [[Questões em Aberto]]: o Narrador decide à mesa.
 
 ## D188 — Criação de personagem
-- **Attributes: 4, 3, 3, 3, 2** (o 4 no Attribute recomendado pela Classe). É um **desvio deliberado**: a regra oficial da v1.1 é 4, 3, 2, 2, 1 ([[Upcoming Changes for v1.1]], [[Discrepâncias de Edição]]). A mesa prefere 4, 3, 3, 3, 2 porque é o array do Player's Guide e dos pregens, e porque os Attributes só sobem com a Rank.
+- **Attributes: 4, 3, 2, 2, 1** (o 4 no Attribute recomendado pela Classe), a regra oficial da v1.1 ([[Upcoming Changes for v1.1]], [[Discrepâncias de Edição]]). O 4, 3, 3, 3, 2 do Player's Guide e dos pregens não se usa.
 - O resto da criação segue o HB v1.1 ([[Criar um Treinador]]).
 - **Classes:** as 7 Standard são livres. As 5 Unique (Coordinator, Ranger, Archaeologist, Ex-Villain, Agent) exigem conversa com o Narrador e há **no máximo 1 por party**.
 - **Active Pokémon por Trainer Rank**, como no livro: Bronze 3, Silver 4, Gold 5, Platinum+ 6 ([[Ranks e EXP]]).

@@ -13,7 +13,7 @@ fontes: ["HB v1.1 pp.11–22, 35, 38, 54, 79", "PG v1.1 pp.10, 13–23", "Traine
 3. **Nature** + a sua Feature.
 4. **Primeiro Key Item** + a sua Feature.
 5. **Trainer Class** + a Feature de Bronze.
-6. **Attributes**: **4, 3, 2, 2, 1** (HB v1.1) — o 4 no Attribute recomendado pela Classe. ⚠ Outras fontes dizem 4, 3, 3, 3, 2 (ver Discrepância). **Na mesa do Pokémon King: 4, 3, 3, 3, 2** ([[Regras da Casa#Criação de personagem]], D188).
+6. **Attributes**: **4, 3, 2, 2, 1** (HB v1.1) — o 4 no Attribute recomendado pela Classe. ⚠ Outras fontes dizem 4, 3, 3, 3, 2 (ver Discrepância). **Na mesa do Pokémon King: 4, 3, 2, 2, 1**, como no HB v1.1 ([[Regras da Casa#Criação de personagem]], D188).
 7. **Skills**: 4 Skills a **1** e 2 Skills a **−1**.
 
 Fonte: ([[Pokémon Heroes Handbook v1.1.pdf#page=35|HB p.35]], *Design a Trainer*); ([[Pokémon Heroes Player's Guide v1.1.pdf#page=10|PG p.10]], *Make a Trainer in 10 Minutes!*). Depois disto, constrói os Pokémon ([[Construir um Pokémon]]) ([[Pokémon Heroes Handbook v1.1.pdf#page=38|HB p.38]]).
@@ -87,7 +87,7 @@ Escolhe **um** destes; dá a tua **segunda Feature**. Escreve-o na caixa *Key It
 - Escreve cada valor na caixa grande do Attribute (Heart, Nimble, Research, Soul, Tactics) ([[Pokemon Heroes Trainer's License.pdf#page=1|Trainer's License p.1]]). O 4 vai, em princípio, no Attribute recomendado pela Classe. → [[Atributos e Perícias]].
 
 > [!success] Pokémon King — decidido (D188)
-> A mesa usa **4, 3, 3, 3, 2** (o array do PG v1.1 e dos pregens). Ver [[Regras da Casa#Criação de personagem]].
+> A mesa usa **4, 3, 2, 2, 1** (o oficial do HB v1.1; não o 4, 3, 3, 3, 2 do PG e dos pregens). Ver [[Regras da Casa#Criação de personagem]].
 
 > [!danger] Discrepância — distribuição dos Attributes
 > **HB v1.1**: 4, 3, 2, 2, 1 (soma 12) — em *Trainer Class* ([[Pokémon Heroes Handbook v1.1.pdf#page=22|HB p.22]]) e em *Design a Trainer* ([[Pokémon Heroes Handbook v1.1.pdf#page=35|HB p.35]]).

@@ -14,7 +14,7 @@ Regra por defeito desta referência: vale o **HB v1.1**. Quando o próprio HB v1
 
 | Tema | O que dizem as fontes | Onde |
 |---|---|---|
-| Attributes iniciais | HB v1.1: **4,3,2,2,1** (p.22, p.35). PG v1.1, HB v1.0 e os 4 pregens: **4,3,3,3,2**. O [[Upcoming Changes for v1.1|changelog do autor]] confirma 4,3,2,2,1 como a regra da v1.1. ✅ **Pokémon King: 4,3,3,3,2** como regra da casa (D188) | [[Criar um Treinador]], [[Discrepâncias de Edição]] |
+| Attributes iniciais | HB v1.1: **4,3,2,2,1** (p.22, p.35). PG v1.1, HB v1.0 e os 4 pregens: **4,3,3,3,2**. O [[Upcoming Changes for v1.1|changelog do autor]] confirma 4,3,2,2,1 como a regra da v1.1. ✅ **Pokémon King: 4,3,2,2,1**, o oficial (D188, Tiago 2026-12-09) | [[Criar um Treinador]], [[Discrepâncias de Edição]] |
 | Strength no dano | HB p.43, p.63 e a ficha: Successes + Power + **Strength**. HB p.56 e a aventura tutorial omitem Strength | [[Ronda de Batalha#4. O teu turno — Using Moves]], [[Moves — Como Funcionam#Resolver um Move de dano]] |
 | Banda de Power +1 | 35–45 (HB p.41 e ficha) vs 30–40 (HB p.46, p.54) | [[Moves — Como Funcionam#Tabela de conversão (valores dos jogos → Heroes)]] |
 | Custos e momento de gastar EXP em Pokémon | HB p.44 (10, 20, 30… por HP; Move 10 EXP; em cidade/lugar seguro ou durante Train) vs HB p.83 e PG p.63 (fórmula diferente; "by Rank limits and Move Power"; só em Downtime) | [[Progressão do Pokémon]], [[Cenas e Downtime]] |
@@ -109,6 +109,6 @@ Regra por defeito desta referência: vale o **HB v1.1**. Quando o próprio HB v1
 
 ## 4. Pokémon King (campanha)
 - ✅ D179 vs D180: as regras novas são regras da casa **por cima** do Heroes (D187).
-- ✅ O d100 das rotas e o Check: +5 por Sucesso; Safari igual (D190). ✅ ¥ = Poké (D189). ✅ "Nível" nas notas = só Moves e fase (D188). ✅ Attributes 4,3,3,3,2, Unique com conversa (máx. 1 por party), Active Pokémon por Rank (D188).
+- ✅ O d100 das rotas e o Check: +5 por Sucesso; Safari igual (D190). ✅ ¥ = Poké (D189). ✅ "Nível" nas notas = só Moves e fase (D188). ✅ Attributes 4,3,2,2,1 (oficial), Unique com conversa (máx. 1 por party), Active Pokémon por Rank (D188).
 - Por decidir: Trainer Rank por party (a Party Tracker tem um único "Current Party Rank").
 → tudo em [[Regras da Casa]] (secções 1, 2 e 7).

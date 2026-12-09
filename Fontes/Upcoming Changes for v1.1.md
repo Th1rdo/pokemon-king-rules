@@ -47,6 +47,6 @@ modificado: 2025-06-20
 - Alter starting array: 4,3,2,2,1
 
 ## O que isto confirma
-- **O array 4, 3, 2, 2, 1 é a regra pretendida da v1.1** (último ponto). O HB v1.1 aplicou-o; o PG v1.1 ficou com 4, 3, 3, 3, 2 por esquecimento. A mesa do Pokémon King usa 4, 3, 3, 3, 2 como **regra da casa** ([[Regras da Casa#Criação de personagem]], D188).
+- **O array 4, 3, 2, 2, 1 é a regra pretendida da v1.1** (último ponto). O HB v1.1 aplicou-o; o PG v1.1 ficou com 4, 3, 3, 3, 2 por esquecimento. A mesa do Pokémon King usa o oficial **4, 3, 2, 2, 1** ([[Regras da Casa#Criação de personagem]], D188).
 - As errata (Clash com 1 Stress, Clash não vale contra Totem, Spectators criam Tags, tabelas novas de Strength e Speed) já estavam no PG v1.0 (30/05/2025) e só entraram no HB na v1.1.
 - "the Bonded" é a classe que saiu como **Soul-Bond**.

@@ -9,7 +9,7 @@ fontes: ["HB v1.1 / HB v1.0 (comparação integral)", "PG v1.1 / PG v1.0 (compar
 
 ## Resumo
 - **Regra de desempate:** vale o **HB v1.1** ([[DECISÕES]] D179: a mesa joga Pokémon Heroes e a captura segue o Handbook v1.1). As folhas, os pregens e a aventura são da era v1.0 e ficaram para trás.
-- **Maior divergência ainda viva:** a distribuição de Atributos na criação — **4, 3, 2, 2, 1** no HB v1.1 contra **4, 3, 3, 3, 2** no PG v1.1 e em todos os pregens. O [[Upcoming Changes for v1.1|changelog do autor]] confirma que **4, 3, 2, 2, 1 é a regra pretendida** ("Alter starting array: 4,3,2,2,1"); o PG v1.1 ficou por atualizar. A mesa usa 4, 3, 3, 3, 2 como regra da casa (D188).
+- **Maior divergência ainda viva:** a distribuição de Atributos na criação — **4, 3, 2, 2, 1** no HB v1.1 contra **4, 3, 3, 3, 2** no PG v1.1 e em todos os pregens. O [[Upcoming Changes for v1.1|changelog do autor]] confirma que **4, 3, 2, 2, 1 é a regra pretendida** ("Alter starting array: 4,3,2,2,1"); o PG v1.1 ficou por atualizar. A mesa usa **4, 3, 2, 2, 1**, o oficial (D188).
 - **Mudanças v1.1 com mais peso na mesa:** Clash passa a custar 1 Stress; tabelas de Strength e Speed mais generosas; Totem Pokémon refeitos (Tactics 4+, Strength +1–3, não se pode fazer Clash, Call for Help a 4+); classe nova **Soul-Bond**; Spectators podem gastar o Token para criar uma complicação; Tera deixa de falar em "Plus Die do STAB".
 - O **HB v1.1 contradiz-se** em alguns números (tabela de Power 35–45 vs 30–40; EXP por sessão 5–20 vs 10–30; custo de aprender Move). Estão listados abaixo com a leitura recomendada — exceto a banda do Power +1, que **não tem leitura por defeito** (a mesa decide).
 
@@ -69,7 +69,7 @@ O HB v1.1 tem a Soul-Bond com o mesmo texto do PG v1.1 ([[Pokémon Heroes Handbo
 | **Stress Moves — quando** | "at any point, you may incur one Stress in order to…" (sem a restrição) ([[Pokémon Heroes Player's Guide v1.1.pdf#page=19\|PG p.19]]) | "as an action or in place of commanding a Pokémon to use a Move" ([[Pokémon Heroes Handbook v1.1.pdf#page=18\|HB p.18]]) | HB v1.1 |
 | Natures nos Pokémon | Frase só do PG: "Feel free to use the Natures section of the Trainer License to quickly assign a personality to a new Pokémon" ([[Pokémon Heroes Player's Guide v1.1.pdf#page=42\|PG p.42]]) | não tem | sem conflito (sugestão de sabor) |
 
-> [!success] Pokémon King — decidido (D188): a mesa usa **4, 3, 3, 3, 2**. Ver [[Regras da Casa#Criação de personagem]].
+> [!success] Pokémon King — decidido (D188): a mesa usa **4, 3, 2, 2, 1** (o oficial da v1.1). Ver [[Regras da Casa#Criação de personagem]].
 
 > [!danger] Discrepância — Atributos iniciais (4/3/2/2/1 ou 4/3/3/3/2)
 > O HB v1.1 mudou para **4, 3, 2, 2, 1** (soma 12) nas duas passagens ([[Pokémon Heroes Handbook v1.1.pdf#page=22\|HB p.22]], [[Pokémon Heroes Handbook v1.1.pdf#page=35\|HB p.35]]). O PG v1.1 ([[Pokémon Heroes Player's Guide v1.1.pdf#page=10\|PG p.10]], p.23), o HB v1.0 e os quatro pregens usam **4, 3, 3, 3, 2** (soma 15). O texto do HB v1.1 é o que vale pela regra da campanha, mas a diferença é grande (3 pontos de Atributo = 3 dados) e o PG que os jogadores leem diz outra coisa. **Confirmado pelo [[Upcoming Changes for v1.1|changelog do autor]]** (20/06/2025): "Alter starting array: 4,3,2,2,1" era uma mudança planeada da v1.1, por isso o PG v1.1 está desatualizado nesta linha. **A mesa decidiu 4, 3, 3, 3, 2 como regra da casa (D188).**

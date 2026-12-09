@@ -27,7 +27,7 @@ Ordem oficial: identidade → Rank → Nature → Key Item → Class → Attribu
    > "Not caught yet" = **espécie**; os 3 contam nos d6 e nos (+), não nos (−) → [[Classes de Treinador#Novel Catching Star]].
 7. **Attributes 4, 3, 2, 2, 1**, com o 4 no recomendado: **Research 4 · Nimble 3 · Tactics 2 · Soul 2 · Heart 1**. Máximo 6 por Attribute ([[Pokémon Heroes Handbook v1.1.pdf#page=22|HB p.22]], [[Pokémon Heroes Handbook v1.1.pdf#page=35|HB p.35]], [[Pokémon Heroes Handbook v1.1.pdf#page=12|HB p.12]]) → [[Criar um Treinador#Passo 6 — Attributes]], [[Atributos e Perícias#Limites]].
    > [!danger] Discrepância
-   > PG v1.1 ([[Pokémon Heroes Player's Guide v1.1.pdf#page=10|PG p.10]], [[Pokémon Heroes Player's Guide v1.1.pdf#page=23|PG p.23]]), HB v1.0 e os pregens usam **4, 3, 3, 3, 2**. O texto do HB v1.1 diz 4, 3, 2, 2, 1 (usado aqui). A mesa deve fixar → [[Questões em Aberto#1. Contradições que a mesa deve fixar (alto impacto)]]. Com 4,3,3,3,2 a Inês seria, p.ex., Research 4 · Nimble 3 · Tactics 3 · Soul 3 · Heart 2.
+   > PG v1.1 ([[Pokémon Heroes Player's Guide v1.1.pdf#page=10|PG p.10]], [[Pokémon Heroes Player's Guide v1.1.pdf#page=23|PG p.23]]), HB v1.0 e os pregens usam **4, 3, 3, 3, 2**. O texto do HB v1.1 diz 4, 3, 2, 2, 1 (usado aqui). O Pokémon King usa 4, 3, 2, 2, 1 (D188), como aqui. Com 4,3,3,3,2 a Inês seria, p.ex., Research 4 · Nimble 3 · Tactics 3 · Soul 3 · Heart 2.
 8. **Skills: quatro a 1, duas a −1, o resto a 0**; máximo 2 ([[Pokémon Heroes Handbook v1.1.pdf#page=22|HB p.22]], [[Pokémon Heroes Handbook v1.1.pdf#page=12|HB p.12]]) → [[Criar um Treinador#Passo 7 — Skills]], [[Atributos e Perícias#As doze Skills]].
 
    | Attribute | Skills |

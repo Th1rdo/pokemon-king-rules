@@ -32,7 +32,7 @@ The rules the Pokémon King table plays, as Markdown notes (written in Portugues
 
 ## Quick numbers (house rules included)
 - **Check:** roll d6 = Attribute (max 6), +1 (+)d8 per positive Skill point, (−)d4 for a Skill at −1; max 4 (+) and 4 (−). 4+ on d6/d8 = Success; 1 on d6/d4 = Failure (cancels a Success); d8 never fails, d4 never succeeds. Pass = ≥1 net Success. Critical = a d8 shows 8 and no die shows 1.
-- **Trainer:** Heart (Body, Mind, Cool), Nimble (Catch, Dex, Str), Research (Bio, Lore, Search), Soul (Charm, Lead, Guile), Tactics (no Skills; rolls all Pokémon Moves). Start **4,3,3,3,2** (house rule), Skills four at 1 and two at −1, Stress threshold 3, ¥2000.
+- **Trainer:** Heart (Body, Mind, Cool), Nimble (Catch, Dex, Str), Research (Bio, Lore, Search), Soul (Charm, Lead, Guile), Tactics (no Skills; rolls all Pokémon Moves). Start **4,3,2,2,1** (official v1.1), Skills four at 1 and two at −1, Stress threshold 3, ¥2000.
 - **Ranks:** Bronze/Silver/Gold/Platinum/Diamond/Emerald/Master → Active Pokémon 3/4/5/6/6/6/6 → max Move level learnable 20/30/40/50/75/90/100.
 - **Pokémon:** HP = max(base HP, Def, SpDef) ÷ 10 rounded down, min 3 (up to 5 increases, cap 30). Strength from max(Atk, SpAtk): 1–89 +0, 90–119 +1, 120–149 +2, 150+ +3. Speed from base Speed: 1–79 +0, 80–110 (+), 111+ (++). Up to 4 Moves, 1 Ability. No levels.
 - **Damage:** net Successes + Power + Strength (min 1 with ≥1 Success); STAB = 1 Success already in the pool; type matchups +1/−1, double +3/−3, immune X; Critical +3.
