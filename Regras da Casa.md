@@ -41,6 +41,8 @@ aliases: [House Rules, Regras da Casa]
      | 2 Abilities | 1–10 a 1.ª · 11–20 a 2.ª |
      | 1 Ability + Hidden | 1–18 a normal · **19–20 Hidden** |
      | 2 Abilities + Hidden | 1–9 a 1.ª · 10–18 a 2.ª · **19–20 Hidden** |
+
+     *Verificado a 2026-12-09 contra os dados da PokeAPI (1351 Pokémon e formas) e os 84 fakemons da Pokédex: não há outros casos. "2 Abilities sem Hidden" nem existe hoje (fica na tabela por segurança). As Megas não se rolam: não aparecem selvagens e usam a Ability da Mega.*
   2. **Capturar mantém a Ability** que o Pokémon tinha. Não se escolhe outra depois.
   3. **Quando se sabe:** o Narrador anuncia quando a Ability faz efeito em batalha; ao capturar fica sempre na ficha. Antes disso, um Check de **Research + Bio** (1 Sucesso) durante o encontro revela-a.
   4. **Starter** (caixa do Looker) e Pokémon recebidos de NPCs: o jogador escolhe entre as Abilities **normais** (nunca a Hidden). Pokémon de Treinadores inimigos: o Narrador escolhe, como no livro.
