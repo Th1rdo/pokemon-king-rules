@@ -90,6 +90,9 @@ fontes: ["HB v1.1 pp.64-65", "HB v1.1 p.55", "HB v1.1 p.63", "HB v1.1 pp.11, 18,
 > - Que Moves traz o capturado, e se mantém um Move acima do limite de nível do Rank do captor — ver [[Construir um Pokémon#Moves de um Pokémon selvagem ou recém-capturado]].
 > - Limites de equipa/party ao capturar (ver [[Pokémon Fora de Batalha]] / [[Criar um Treinador]]).
 
+## Depois de capturar
+- O Pokémon fica com a **Ability** que tinha (rolada quando apareceu) → [[Regras da Casa#Ability dos Pokémon selvagens e capturados]] (D191, regra da casa).
+
 ## Exemplos
 > [!example] Exemplo (*The Runaway Pokeball*, Scene 2)
 > Phantump, Spinarak e Drowzee selvagens têm Tactics 1 e **CD 2**; "Catching a Pokémon requires a Nimble check, and the check must meet or beat the target's Catching Difficulty (CD)". O Snorlax tem **CD 5** ([[The Runaway Pokeball.docx|Runaway Pokeball]]).

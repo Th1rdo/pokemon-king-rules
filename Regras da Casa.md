@@ -30,6 +30,20 @@ aliases: [House Rules, Regras da Casa]
 - **Encontros que acontecem** (a caminho, emboscadas): d100 simples, sem Check.
 - Pesca e surf: a mesma regra, na tabela de água da área.
 
+## D191 — Ability dos Pokémon selvagens e capturados
+- **O que o livro diz:** quem constrói o Pokémon escolhe uma das Abilities da espécie (1–2 normais, Hidden mais rara) ([[Pokémon Heroes Handbook v1.1.pdf#page=38|HB p.38]], [[Pokémon Heroes Handbook v1.1.pdf#page=50|HB p.50]]). Não diz como se decide num selvagem, se muda ao capturar, nem quando o jogador a fica a saber.
+- **Regra da casa (D191):**
+  1. **Rola-se quando o Pokémon aparece** (rota, santuário, pesca/surf, Safari, Raikinho), antes da batalha: **1d20**. **20 → Hidden Ability** (se a espécie tiver). Senão: espécie com 2 Abilities normais → **1–10 a primeira, 11–19 a segunda** (pela ordem da Pokédex/Bulbapedia); com 1 → essa. **Santuários e Safari: Hidden com 19–20.**
+  2. **Capturar mantém a Ability** que o Pokémon tinha. Não se escolhe outra depois.
+  3. **Quando se sabe:** o Narrador anuncia quando a Ability faz efeito em batalha; ao capturar fica sempre na ficha. Antes disso, um Check de **Research + Bio** (1 Sucesso) durante o encontro revela-a.
+  4. **Starter** (caixa do Looker) e Pokémon recebidos de NPCs: o jogador escolhe entre as Abilities **normais** (nunca a Hidden). Pokémon de Treinadores inimigos: o Narrador escolhe, como no livro.
+  5. **Evoluir:** fica na mesma posição (1.ª → 1.ª, 2.ª → 2.ª, Hidden → Hidden), com o efeito da forma nova ([[Pokémon Heroes Handbook v1.1.pdf#page=47|HB p.47]]).
+  6. **Mudar depois:** só a Hidden, com NPC especial e EXP ([[Pokémon Heroes Handbook v1.1.pdf#page=45|HB p.45]]); o Narrador fixa o custo. Trocar entre normais só com um item ou NPC que o Narrador ponha no mundo.
+- **Fakemons:** a lista da nota da Pokédex (normais + "Hidden Ability") serve para o d20. O efeito traduz-se pelo [[Ability Dex]] ou com o Narrador.
+- **Toca:** [[Construir um Pokémon]], [[Captura]], [[Moves — Como Funcionam#Abilities]], [[Progressão do Pokémon]], Encontros por Rota (nota da campanha).
+- **Estado:** decidido. **Fonte:** D191 (o Tiago pediu para criarmos a regra, 2026-12-09).
+
+
 ## Tabelas de encontros (formato)
 - Cada área tem uma tabela **1d100 com 12 slots** (20 · 20 · 10 · 10 · 10 · 10 · 5 · 5 · 4 · 4 · 1 · 1), com coluna de dia e de noite.
 - **Água:** cana velha 70 · 30 · cana boa 60 · 20 · 20 · super cana 40 · 40 · 15 · 4 · 1 · surf 60 · 30 · 5 · 4 · 1.
