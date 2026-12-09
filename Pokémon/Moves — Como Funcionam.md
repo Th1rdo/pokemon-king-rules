@@ -228,7 +228,7 @@ Como ler as fórmulas que o Move Dex e o Ability Dex repetem (Move Dex.xlsx › 
 - **Limite de Initiative:** Abilities de Speed duradouras dão no máximo **+1 à Initiative** ([[Pokémon Heroes Handbook v1.1.pdf#page=42|HB p.42]]).
 - **Ganhar Hidden Abilities:** com NPCs especiais, pode gastar-se EXP em vez de Poké para ganhar Hidden Abilities ([[Pokémon Heroes Handbook v1.1.pdf#page=45|HB p.45]]; ver [[Progressão do Pokémon]]).
 - **Evolução:** actualiza a Ability se mudar ([[Pokémon Heroes Handbook v1.1.pdf#page=47|HB p.47]]).
-- **Pokémon King:** selvagens rolam a Ability (1d20, 20 = Hidden), capturar mantém-na → [[Regras da Casa#Ability dos Pokémon selvagens e capturados]] (D191).
+- **Pokémon King:** selvagens rolam a Ability (1d20 para a Hidden, 1d6 entre as normais), capturar mantém-na → [[Regras da Casa#Ability dos Pokémon selvagens e capturados]] (D191).
 - Na ficha: nome no campo **Ability** e o efeito traduzido na caixa por baixo.
 
 > [!example] Exemplo (HB p.50) — Intimidate e Quick Feet
