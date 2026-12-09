@@ -33,11 +33,14 @@ aliases: [House Rules, Regras da Casa]
 ## D191 — Ability dos Pokémon selvagens e capturados
 - **O que o livro diz:** quem constrói o Pokémon escolhe uma das Abilities da espécie (1–2 normais, Hidden mais rara) ([[Pokémon Heroes Handbook v1.1.pdf#page=38|HB p.38]], [[Pokémon Heroes Handbook v1.1.pdf#page=50|HB p.50]]). Não diz como se decide num selvagem, se muda ao capturar, nem quando o jogador a fica a saber.
 - **Regra da casa (D191):**
-  1. **Rola-se quando o Pokémon aparece** (rota, santuário, pesca/surf, Safari, Raikinho), antes da batalha, em dois passos:
-     - **Hidden?** Se a espécie tem Hidden Ability: **1d20**, com **20 → Hidden** (**santuários e Safari: 19–20**). Se não tem Hidden, salta-se este passo.
-     - **Qual das normais?** 1 normal → essa. 2 normais → **1d6: 1–3 a primeira, 4–6 a segunda**. 3 normais (alguns fakemons/formas) → **1d6: 1–2, 3–4, 5–6**. A ordem é a da Pokédex/Bulbapedia.
-     - Espécie só com Hidden listada, ou sem Abilities na nota: o Narrador escolhe.
-     - Exemplos: Ditto (Limber + Hidden Imposter) → d20, 20 = Imposter, senão Limber. Unown (só Levitate) → nada a rolar. Fakemon com 2 normais e sem Hidden → só o d6.
+  1. **Rola-se 1d20 quando o Pokémon aparece** (rota, santuário, pesca/surf, Safari, Raikinho), antes da batalha. A ordem das Abilities é a da Pokédex/Bulbapedia.
+
+     | A espécie tem | 1d20 |
+     |---|---|
+     | 1 Ability | não se rola |
+     | 2 Abilities | 1–10 a 1.ª · 11–20 a 2.ª |
+     | 1 Ability + Hidden | 1–18 a normal · **19–20 Hidden** |
+     | 2 Abilities + Hidden | 1–9 a 1.ª · 10–18 a 2.ª · **19–20 Hidden** |
   2. **Capturar mantém a Ability** que o Pokémon tinha. Não se escolhe outra depois.
   3. **Quando se sabe:** o Narrador anuncia quando a Ability faz efeito em batalha; ao capturar fica sempre na ficha. Antes disso, um Check de **Research + Bio** (1 Sucesso) durante o encontro revela-a.
   4. **Starter** (caixa do Looker) e Pokémon recebidos de NPCs: o jogador escolhe entre as Abilities **normais** (nunca a Hidden). Pokémon de Treinadores inimigos: o Narrador escolhe, como no livro.
